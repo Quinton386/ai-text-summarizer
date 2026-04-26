@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Text Summarizer</title>
+</head>
+<body>
+
+    <h1>AI Text Summarizer</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <label>Upload TXT File:</label><br><br>
+        <input type="file" name="file" accept=".txt">
+        <br><br>
+        <button type="submit">Upload & Summarize</button>
+    </form>
+
+    <hr>
+
+    <h2>Original Text</h2>
+    <p>{{ original_text }}</p>
+
+    <hr>
+
+    <h2>Summary Output</h2>
+    <p>{{ summary }}</p>
+
+</body>
+</html>
